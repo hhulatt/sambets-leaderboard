@@ -1,0 +1,100 @@
+{
+  "cycle": "2026-11-30",
+  "periodStart": "2026-11-30",
+  "periodEnd": "2026-12-06",
+  "cycleMode": "weekly",
+  "cycleStartDay": 1,
+  "timezone": "Europe/London",
+  "fullUsernames": false,
+  "prizePool": 100,
+  "prizes": [
+    50,
+    25,
+    20,
+    5
+  ],
+  "boardSize": 25,
+  "totalWagered": 11473.34,
+  "playerCount": 11,
+  "cacheUpdatedAt": "2026-12-07 03:59:19",
+  "updatedAt": "2026-12-07T03:59:19.184Z",
+  "entries": [
+    {
+      "rank": 1,
+      "masked": "Mr****by",
+      "hash": "d894ce9f80ec2e00",
+      "wagered": 5753.24,
+      "prize": 50
+    },
+    {
+      "rank": 2,
+      "masked": "ol******02",
+      "hash": "c5f9ad9a2ee9af81",
+      "wagered": 3041.06,
+      "prize": 25
+    },
+    {
+      "rank": 3,
+      "masked": "Ro*******06",
+      "hash": "109f3b18ecf92b5d",
+      "wagered": 1709.24,
+      "prize": 20
+    },
+    {
+      "rank": 4,
+      "masked": "Ab******ee",
+      "hash": "6c541504e2787acc",
+      "wagered": 476.14,
+      "prize": 5
+    },
+    {
+      "rank": 5,
+      "masked": "No*******ly",
+      "hash": "a254ca7b3c9a0038",
+      "wagered": 226.55,
+      "prize": 0
+    },
+    {
+      "rank": 6,
+      "masked": "ps*******34",
+      "hash": "6205fdb2eb586dae",
+      "wagered": 101.29,
+      "prize": 0
+    },
+    {
+      "rank": 7,
+      "masked": "Un*********14",
+      "hash": "0ac101331333fa6e",
+      "wagered": 97.19,
+      "prize": 0
+    },
+    {
+      "rank": 8,
+      "masked": "co******am",
+      "hash": "8b108037a4c1e93f",
+      "wagered": 34.91,
+      "prize": 0
+    },
+    {
+      "rank": 9,
+      "masked": "sa***ck",
+      "hash": "dc5a8390e099d4fb",
+      "wagered": 29.55,
+      "prize": 0
+    },
+    {
+      "rank": 10,
+      "masked": "Nv***oo",
+      "hash": "8c2cdfedc3959fcb",
+      "wagered": 3.99,
+      "prize": 0
+    },
+    {
+      "rank": 11,
+      "masked": "Wh*******on",
+      "hash": "0e96ca460977745a",
+      "wagered": 0.18,
+      "prize": 0
+    }
+  ]
+}
