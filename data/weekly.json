@@ -14,69 +14,76 @@
     5
   ],
   "boardSize": 25,
-  "totalWagered": 2730.49,
-  "playerCount": 9,
-  "cacheUpdatedAt": "2027-01-01 05:31:11",
-  "updatedAt": "2027-01-01T05:36:22.603Z",
+  "totalWagered": 4847.94,
+  "playerCount": 10,
+  "cacheUpdatedAt": "2027-01-02 03:04:07",
+  "updatedAt": "2027-01-02T03:04:13.489Z",
   "entries": [
     {
       "rank": 1,
       "masked": "Mr****by",
       "hash": "d894ce9f80ec2e00",
-      "wagered": 1503.2,
+      "wagered": 1942.26,
       "prize": 50
     },
     {
       "rank": 2,
       "masked": "Ab******ee",
       "hash": "6c541504e2787acc",
-      "wagered": 376.13,
+      "wagered": 1580.41,
       "prize": 25
     },
     {
       "rank": 3,
       "masked": "No*******ly",
       "hash": "a254ca7b3c9a0038",
-      "wagered": 331.05,
+      "wagered": 407.54,
       "prize": 20
     },
     {
       "rank": 4,
       "masked": "Ro*******06",
       "hash": "109f3b18ecf92b5d",
-      "wagered": 201.91,
+      "wagered": 347.34,
       "prize": 5
     },
     {
       "rank": 5,
+      "masked": "ol******02",
+      "hash": "c5f9ad9a2ee9af81",
+      "wagered": 248.13,
+      "prize": 0
+    },
+    {
+      "rank": 6,
       "masked": "ps*******34",
       "hash": "6205fdb2eb586dae",
       "wagered": 162.84,
       "prize": 0
     },
     {
-      "rank": 6,
+      "rank": 7,
       "masked": "li******Id",
       "hash": "0d870609e3cff807",
-      "wagered": 71.38,
-      "prize": 0
-    },
-    {
-      "rank": 7,
-      "masked": "Sn*****ng",
-      "hash": "a1e5f541a6950896",
-      "wagered": 51.4,
+      "wagered": 93.4,
       "prize": 0
     },
     {
       "rank": 8,
-      "masked": "ol******02",
-      "hash": "c5f9ad9a2ee9af81",
-      "wagered": 32.55,
+      "masked": "Sn*****ng",
+      "hash": "a1e5f541a6950896",
+      "wagered": 51.67,
       "prize": 0
     },
     {
       "rank": 9,
+      "masked": "Ro*****22",
+      "hash": "1a939e4898eae56f",
+      "wagered": 14.31,
+      "prize": 0
+    },
+    {
+      "rank": 10,
       "masked": "co******am",
       "hash": "8b108037a4c1e93f",
       "wagered": 0.04,
